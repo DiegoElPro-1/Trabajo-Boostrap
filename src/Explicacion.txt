@@ -1,0 +1,61 @@
+1. ¿Qué es React-Bootstrap?
+React-Bootstrap es una librería que permite utilizar los componentes de Bootstrap dentro de aplicaciones desarrolladas con React.
+Esta librería reemplaza el uso de HTML con clases de Bootstrap por componentes de React, lo que facilita la construcción de interfaces modernas y reutilizables.
+React-Bootstrap adapta los estilos y componentes de Bootstrap para que funcionen correctamente con la estructura basada en componentes de React.
+
+2. ¿Para qué se utiliza en aplicaciones React?
+React-Bootstrap se utiliza para:
+Crear interfaces de usuario modernas
+Diseñar aplicaciones web de forma rápida
+Utilizar componentes ya diseñados como:
+Navbar
+Container
+Cards
+Buttons
+Nav
+Esto permite que los desarrolladores puedan crear interfaces profesionales sin tener que diseñar todo desde cero.
+
+3. Ventajas frente a Bootstrap tradicional
+Bootstrap tradicional	React-Bootstrap
+Usa HTML y clases CSS	Usa componentes de React
+Manipulación directa del DOM	Compatible con la estructura de React
+Código más largo	Código más organizado
+No está optimizado para React	Diseñado para React
+Ventajas principales
+Código más limpio
+Mejor organización del proyecto
+Reutilización de componentes
+Integración directa con React
+
+4. Implementación de la aplicación
+La aplicación incluye los siguientes componentes:
+MenuVertical
+InicioRB
+CardRB
+
+5. Componente MenuVertical
+Este componente crea un menú vertical utilizando Navbar y Nav.
+Elemento	Función
+Container	Organiza el contenido de la página
+Navbar	Crea la barra de navegación
+Nav	Contiene las opciones del menú
+Nav.Link	Cada enlace del menú
+bg="dark"	Cambia el fondo a oscuro
+variant="dark"	Cambia el estilo del texto
+
+6. Componente InicioRB
+Este componente muestra un título y un botón usando React-Bootstrap.
+Elemento	Función
+Container	Contenedor principal
+h1	Muestra el título
+Button	Botón de React-Bootstrap
+variant="danger"	Cambia el color del botón
+
+7. Componente CardRB
+Este componente muestra una tarjeta con título, texto y botón.
+Elemento	Función
+Card	Crea una tarjeta
+Card.Body	Contenido de la tarjeta
+Card.Title	Título
+Card.Text	Texto
+Button	Botón dentro de la tarjeta
